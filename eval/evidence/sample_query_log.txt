@@ -1,0 +1,8 @@
+INFO:     Started server process [776]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8002 (Press CTRL+C to quit)
+2026-08-11 07:43:28,918 INFO QUERY q='best hiking trails in colorado' k=3 chunks_retrieved=3 no_context=True latency_ms=31.7 in_tok=0 out_tok=0
+INFO:     127.0.0.1:60666 - "GET /query?q=best+hiking+trails+in+colorado&k=3&mock=true HTTP/1.1" 200 OK
+2026-08-11 07:43:28,934 INFO QUERY q='what is nDCG' k=3 chunks_retrieved=3 no_context=False latency_ms=5.0 in_tok=0 out_tok=0
+INFO:     127.0.0.1:60676 - "GET /query?q=what+is+nDCG&k=3&mock=true HTTP/1.1" 200 OK

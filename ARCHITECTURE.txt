@@ -1,0 +1,40 @@
+Cost-Efficient RAG — Architecture
+
+  PDF / HTML / MD files (corpus/)
+            |
+            v
+  loaders.py  --load raw text-->  chunking.py
+            (chunk_size=500 words, overlap=50 words — configurable via env)
+            |
+            v
+  embeddings.py (TF-IDF + TruncatedSVD, 256-dim, fit once per corpus)
+            |
+            v
+  store.py -- ChromaDB upsert --> vector store + metadata
+            id = sha256(source_path + chunk_index + chunk_text)
+            SAME corpus re-ingested -> SAME ids -> upsert overwrites
+            (no duplicate vectors -- this is the idempotency guarantee)
+
+  ============================ QUERY TIME ============================
+
+  GET /query?q=...&k=5&source=<optional metadata filter>
+            |
+            v
+  store.query()  -->  top-k chunks + similarity scores
+            |
+            v
+      best similarity < NO_CONTEXT_SIM_THRESHOLD (0.65)?
+            |                                   |
+           YES                                  NO
+            |                                   |
+            v                                   v
+  return fixed "no relevant           generation.py: build context block +
+  context" message.                   call LLM with system prompt requiring
+  LLM is NEVER called.                per-claim [chunk_i] citations, forbids
+  <-- NO-CONTEXT BRANCH                outside-knowledge answers
+            |                                   |
+            +-------------------+---------------+
+                                |
+                                v
+                  cited, grounded answer returned
+                  latency / chunk_count / token usage logged

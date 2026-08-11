@@ -1,0 +1,27 @@
+{
+  "assumptions": "\nCost comparison: this stack (embedded Chroma on a small VM) vs a managed\nvector DB, at 100K / 1M / 10M vectors. All numbers are *assumptions*,\nstated explicitly \u2014 this is a spreadsheet exercise, not a live pricing\nAPI call (managed vendors change list prices often; treat as illustrative).\n\nMANAGED DB ASSUMPTIONS (modeled loosely on Pinecone-style pod pricing,\nAug 2026 list-price ballpark):\n  - Billing is pod-hours, not query volume (see corpus/vector_databases.md).\n  - A pod holds ~1M vectors at 768 dimensions comfortably in memory.\n  - 1 replica for availability (2x the base pod cost) is assumed at every\n    scale, since a single-replica prod service is not a realistic default.\n  - Base pod: $70/mo (s1 tier equivalent, per published starter pricing).\n\nSELF-HOSTED (this stack) ASSUMPTIONS:\n  - Runs on a single cloud VM sized to hold the index on disk with an\n    in-memory cache; no managed-service markup.\n  - VM pricing tier scales with vectors needed to stay resident/cached.\n  - Does NOT include engineer time for ops (backups, scaling, on-call) \u2014\n    that is the trade-off being accepted, discussed qualitatively in the\n    README, not priced in dollars here.\n",
+  "embedding_dim_normalized_to": 768,
+  "rows": [
+    {
+      "vectors": 100000,
+      "self_hosted_usd_per_month": 12,
+      "managed_usd_per_month": 140,
+      "savings_usd_per_month": 128,
+      "savings_pct": 91.4
+    },
+    {
+      "vectors": 1000000,
+      "self_hosted_usd_per_month": 40,
+      "managed_usd_per_month": 140,
+      "savings_usd_per_month": 100,
+      "savings_pct": 71.4
+    },
+    {
+      "vectors": 10000000,
+      "self_hosted_usd_per_month": 160,
+      "managed_usd_per_month": 1400,
+      "savings_usd_per_month": 1240,
+      "savings_pct": 88.6
+    }
+  ]
+}

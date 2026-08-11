@@ -1,0 +1,6 @@
+Vector count before any ingest run: 6
+Ingest run 1 result: {'files': 6, 'chunks_upserted': 6, 'chunks_pruned': 0, 'total_vectors': 6, 'chunk_size': 500, 'chunk_overlap': 50}
+Vector count after run 1: 6
+Ingest run 2 (same corpus, no changes) result: {'files': 6, 'chunks_upserted': 6, 'chunks_pruned': 0, 'total_vectors': 6, 'chunk_size': 500, 'chunk_overlap': 50}
+Vector count after run 2: 6
+UNCHANGED: True

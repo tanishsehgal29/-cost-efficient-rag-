@@ -1,0 +1,9 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+chromadb==0.5.5
+scikit-learn==1.5.1
+pypdf==4.3.1
+beautifulsoup4==4.12.3
+markdown==3.6
+anthropic==0.34.2
+python-dotenv==1.0.1

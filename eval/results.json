@@ -1,0 +1,568 @@
+{
+  "summary": {
+    "k": 5,
+    "mock_mode": true,
+    "n_questions": 20,
+    "n_answerable": 19,
+    "n_no_context": 1,
+    "retrieval": {
+      "recall_at_k": 1.0,
+      "mrr": 0.8526315789473684,
+      "ndcg_at_k": 0.8900300958694932,
+      "context_precision": 0.2
+    },
+    "answer_quality": {
+      "faithfulness_mean_1to5": 4.4,
+      "relevance_mean_1to5": 4.0,
+      "em": 0.0,
+      "f1": 0.09626685016764241
+    },
+    "no_context_handling": {
+      "correct_abstain_rate": 1.0
+    },
+    "latency_ms": {
+      "retrieval_p50": 2.1486282348632812,
+      "retrieval_p95": 3.1735897064208984
+    }
+  },
+  "per_question": [
+    {
+      "id": "q1",
+      "question": "Why does a large but lightly-queried vector index still cost a lot on managed services?",
+      "relevant_sources": [
+        "vector_databases.md"
+      ],
+      "retrieved_sources": [
+        "vector_databases.md",
+        "cost_modeling.md",
+        "embedding_models.md",
+        "rag_architecture.md",
+        "llm_judge_basics.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'Why does a large but lightly-queried vector index still cost a lot on managed services?': Vector Databases A vector database stores high-dimensional embeddings and supports approximate nearest neighbor (ANN) search. Popular indexing algorithms include HNSW (Hierarchical Navigable Small World graphs), IVF (Inv... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.09375000000000001,
+      "retrieval_latency_ms": 10.480880737304688,
+      "generation_latency_ms": 0.00286102294921875
+    },
+    {
+      "id": "q2",
+      "question": "Name two ANN indexing algorithms used by vector databases.",
+      "relevant_sources": [
+        "vector_databases.md"
+      ],
+      "retrieved_sources": [
+        "vector_databases.md",
+        "cost_modeling.md",
+        "embedding_models.md",
+        "llm_judge_basics.md",
+        "retrieval_evaluation.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'Name two ANN indexing algorithms used by vector databases.': Vector Databases A vector database stores high-dimensional embeddings and supports approximate nearest neighbor (ANN) search. Popular indexing algorithms include HNSW (Hierarchical Navigable Small World graphs), IVF (Inv... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.11764705882352941,
+      "retrieval_latency_ms": 3.1735897064208984,
+      "generation_latency_ms": 0.0021457672119140625
+    },
+    {
+      "id": "q3",
+      "question": "What dimensionality does all-MiniLM-L6-v2 produce?",
+      "relevant_sources": [
+        "embedding_models.md"
+      ],
+      "retrieved_sources": [
+        "embedding_models.md",
+        "vector_databases.md",
+        "rag_architecture.md",
+        "retrieval_evaluation.md",
+        "llm_judge_basics.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'What dimensionality does all-MiniLM-L6-v2 produce?': Embedding Models Text embedding models map text into a fixed-size dense vector such that semantically similar text ends up close together in vector space, typically measured with cosine similarity or dot product. Open-so... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.0,
+      "retrieval_latency_ms": 2.820253372192383,
+      "generation_latency_ms": 0.0016689300537109375
+    },
+    {
+      "id": "q4",
+      "question": "What dimensionality does OpenAI text-embedding-3-small produce?",
+      "relevant_sources": [
+        "embedding_models.md"
+      ],
+      "retrieved_sources": [
+        "embedding_models.md",
+        "vector_databases.md",
+        "rag_architecture.md",
+        "retrieval_evaluation.md",
+        "cost_modeling.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'What dimensionality does OpenAI text-embedding-3-small produce?': Embedding Models Text embedding models map text into a fixed-size dense vector such that semantically similar text ends up close together in vector space, typically measured with cosine similarity or dot product. Open-so... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.0,
+      "retrieval_latency_ms": 2.4785995483398438,
+      "generation_latency_ms": 0.0016689300537109375
+    },
+    {
+      "id": "q5",
+      "question": "Why might a hosted embedding model give better retrieval quality than a local open-source one?",
+      "relevant_sources": [
+        "embedding_models.md"
+      ],
+      "retrieved_sources": [
+        "embedding_models.md",
+        "rag_architecture.md",
+        "vector_databases.md",
+        "retrieval_evaluation.md",
+        "cost_modeling.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'Why might a hosted embedding model give better retrieval quality than a local open-source one?': Embedding Models Text embedding models map text into a fixed-size dense vector such that semantically similar text ends up close together in vector space, typically measured with cosine similarity or dot product. Open-so... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.029850746268656716,
+      "retrieval_latency_ms": 2.2726058959960938,
+      "generation_latency_ms": 0.0011920928955078125
+    },
+    {
+      "id": "q6",
+      "question": "What are the main steps in a RAG pipeline, from ingestion to answer?",
+      "relevant_sources": [
+        "rag_architecture.md"
+      ],
+      "retrieved_sources": [
+        "rag_architecture.md",
+        "llm_judge_basics.md",
+        "cost_modeling.md",
+        "embedding_models.md",
+        "retrieval_evaluation.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'What are the main steps in a RAG pipeline, from ingestion to answer?': RAG Architecture Retrieval-Augmented Generation (RAG) combines a retrieval step over a document corpus with a generative language model. The typical pipeline is: ingest documents, split them into chunks, embed each chunk... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.12307692307692308,
+      "retrieval_latency_ms": 2.191305160522461,
+      "generation_latency_ms": 0.001430511474609375
+    },
+    {
+      "id": "q7",
+      "question": "What trade-off does small chunk size introduce in a RAG system?",
+      "relevant_sources": [
+        "rag_architecture.md"
+      ],
+      "retrieved_sources": [
+        "rag_architecture.md",
+        "cost_modeling.md",
+        "embedding_models.md",
+        "retrieval_evaluation.md",
+        "vector_databases.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'What trade-off does small chunk size introduce in a RAG system?': RAG Architecture Retrieval-Augmented Generation (RAG) combines a retrieval step over a document corpus with a generative language model. The typical pipeline is: ingest documents, split them into chunks, embed each chunk... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.03278688524590164,
+      "retrieval_latency_ms": 2.1486282348632812,
+      "generation_latency_ms": 0.0016689300537109375
+    },
+    {
+      "id": "q8",
+      "question": "What is a common overlap size recommendation relative to chunk size?",
+      "relevant_sources": [
+        "rag_architecture.md"
+      ],
+      "retrieved_sources": [
+        "rag_architecture.md",
+        "embedding_models.md",
+        "llm_judge_basics.md",
+        "retrieval_evaluation.md",
+        "cost_modeling.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'What is a common overlap size recommendation relative to chunk size?': RAG Architecture Retrieval-Augmented Generation (RAG) combines a retrieval step over a document corpus with a generative language model. The typical pipeline is: ingest documents, split them into chunks, embed each chunk... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.06779661016949153,
+      "retrieval_latency_ms": 2.1750926971435547,
+      "generation_latency_ms": 0.0019073486328125
+    },
+    {
+      "id": "q9",
+      "question": "How should a RAG system avoid hallucinating when nothing relevant is retrieved?",
+      "relevant_sources": [
+        "rag_architecture.md"
+      ],
+      "retrieved_sources": [
+        "retrieval_evaluation.md",
+        "rag_architecture.md",
+        "llm_judge_basics.md",
+        "cost_modeling.md",
+        "embedding_models.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'How should a RAG system avoid hallucinating when nothing relevant is retrieved?': Evaluating Retrieval Quality Recall@k measures whether at least one relevant document appears in the top-k retrieved results, averaged across a query set \u2014 also called Hit Rate when there is exactly one relevant document... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.08695652173913043,
+      "retrieval_latency_ms": 2.1636486053466797,
+      "generation_latency_ms": 0.0016689300537109375
+    },
+    {
+      "id": "q10",
+      "question": "What does Recall@k measure?",
+      "relevant_sources": [
+        "retrieval_evaluation.md"
+      ],
+      "retrieved_sources": [
+        "rag_architecture.md",
+        "retrieval_evaluation.md",
+        "cost_modeling.md",
+        "embedding_models.md",
+        "llm_judge_basics.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'What does Recall@k measure?': RAG Architecture Retrieval-Augmented Generation (RAG) combines a retrieval step over a document corpus with a generative language model. The typical pipeline is: ingest documents, split them into chunks, embed each chunk... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.10344827586206895,
+      "retrieval_latency_ms": 2.098560333251953,
+      "generation_latency_ms": 0.0016689300537109375
+    },
+    {
+      "id": "q11",
+      "question": "How is Mean Reciprocal Rank calculated for a single query?",
+      "relevant_sources": [
+        "retrieval_evaluation.md"
+      ],
+      "retrieved_sources": [
+        "retrieval_evaluation.md",
+        "cost_modeling.md",
+        "vector_databases.md",
+        "rag_architecture.md",
+        "embedding_models.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'How is Mean Reciprocal Rank calculated for a single query?': Evaluating Retrieval Quality Recall@k measures whether at least one relevant document appears in the top-k retrieved results, averaged across a query set \u2014 also called Hit Rate when there is exactly one relevant document... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.1492537313432836,
+      "retrieval_latency_ms": 2.1054744720458984,
+      "generation_latency_ms": 0.0019073486328125
+    },
+    {
+      "id": "q12",
+      "question": "What does nDCG generalize compared to simpler metrics like Recall@k?",
+      "relevant_sources": [
+        "retrieval_evaluation.md"
+      ],
+      "retrieved_sources": [
+        "retrieval_evaluation.md",
+        "embedding_models.md",
+        "llm_judge_basics.md",
+        "rag_architecture.md",
+        "vector_databases.md"
+      ],
+      "no_context_triggered": true,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "context_precision": 0.2,
+      "answer": "I don't have relevant context in the corpus to answer this question. Try rephrasing, or this may be outside the ingested documents.",
+      "faithfulness": 1,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.0,
+      "retrieval_latency_ms": 2.0902156829833984,
+      "generation_latency_ms": 0.0
+    },
+    {
+      "id": "q13",
+      "question": "What is required to compute context precision?",
+      "relevant_sources": [
+        "retrieval_evaluation.md"
+      ],
+      "retrieved_sources": [
+        "cost_modeling.md",
+        "rag_architecture.md",
+        "vector_databases.md",
+        "llm_judge_basics.md",
+        "retrieval_evaluation.md"
+      ],
+      "no_context_triggered": true,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.2,
+      "ndcg_at_k": 0.38685280723454163,
+      "context_precision": 0.2,
+      "answer": "I don't have relevant context in the corpus to answer this question. Try rephrasing, or this may be outside the ingested documents.",
+      "faithfulness": 1,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.12500000000000003,
+      "retrieval_latency_ms": 2.1190643310546875,
+      "generation_latency_ms": 0.0
+    },
+    {
+      "id": "q14",
+      "question": "What does faithfulness measure in LLM-as-judge evaluation?",
+      "relevant_sources": [
+        "llm_judge_basics.md"
+      ],
+      "retrieved_sources": [
+        "llm_judge_basics.md",
+        "rag_architecture.md",
+        "retrieval_evaluation.md",
+        "cost_modeling.md",
+        "embedding_models.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'What does faithfulness measure in LLM-as-judge evaluation?': LLM-as-Judge for Answer Quality Faithfulness (or groundedness) measures whether every claim in a generated answer is actually supported by the retrieved context, independent of whether the answer matches some external gr... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.3870967741935484,
+      "retrieval_latency_ms": 2.123594284057617,
+      "generation_latency_ms": 0.001430511474609375
+    },
+    {
+      "id": "q15",
+      "question": "How is answer relevance different from faithfulness?",
+      "relevant_sources": [
+        "llm_judge_basics.md"
+      ],
+      "retrieved_sources": [
+        "llm_judge_basics.md",
+        "rag_architecture.md",
+        "retrieval_evaluation.md",
+        "vector_databases.md",
+        "embedding_models.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'How is answer relevance different from faithfulness?': LLM-as-Judge for Answer Quality Faithfulness (or groundedness) measures whether every claim in a generated answer is actually supported by the retrieved context, independent of whether the answer matches some external gr... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.2622950819672131,
+      "retrieval_latency_ms": 2.1185874938964844,
+      "generation_latency_ms": 0.0016689300537109375
+    },
+    {
+      "id": "q16",
+      "question": "What is the difference between EM and F1 for answer evaluation?",
+      "relevant_sources": [
+        "llm_judge_basics.md"
+      ],
+      "retrieved_sources": [
+        "llm_judge_basics.md",
+        "rag_architecture.md",
+        "retrieval_evaluation.md",
+        "vector_databases.md",
+        "embedding_models.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'What is the difference between EM and F1 for answer evaluation?': LLM-as-Judge for Answer Quality Faithfulness (or groundedness) measures whether every claim in a generated answer is actually supported by the retrieved context, independent of whether the answer matches some external gr... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.08955223880597016,
+      "retrieval_latency_ms": 2.045869827270508,
+      "generation_latency_ms": 0.0016689300537109375
+    },
+    {
+      "id": "q17",
+      "question": "Roughly how much does a managed vector DB pod for ~1M vectors cost per month?",
+      "relevant_sources": [
+        "cost_modeling.md"
+      ],
+      "retrieved_sources": [
+        "vector_databases.md",
+        "cost_modeling.md",
+        "embedding_models.md",
+        "rag_architecture.md",
+        "retrieval_evaluation.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'Roughly how much does a managed vector DB pod for ~1M vectors cost per month?': Vector Databases A vector database stores high-dimensional embeddings and supports approximate nearest neighbor (ANN) search. Popular indexing algorithms include HNSW (Hierarchical Navigable Small World graphs), IVF (Inv... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.13114754098360656,
+      "retrieval_latency_ms": 2.1543502807617188,
+      "generation_latency_ms": 0.0021457672119140625
+    },
+    {
+      "id": "q18",
+      "question": "What operational responsibility does a team take on when self-hosting a vector store instead of using a managed service?",
+      "relevant_sources": [
+        "cost_modeling.md"
+      ],
+      "retrieved_sources": [
+        "cost_modeling.md",
+        "vector_databases.md",
+        "embedding_models.md",
+        "rag_architecture.md",
+        "retrieval_evaluation.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'What operational responsibility does a team take on when self-hosting a vector store instead of using a managed service?': Cost Modeling for Vector Search Infrastructure Managed vector database pricing is typically dominated by pod/replica uptime rather than query volume. For example, a starter production pod sized for roughly 1 million 768-... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.029411764705882353,
+      "retrieval_latency_ms": 2.1059513092041016,
+      "generation_latency_ms": 0.0016689300537109375
+    },
+    {
+      "id": "q19",
+      "question": "When does a managed vector DB's premium become worth paying, despite the extra cost?",
+      "relevant_sources": [
+        "cost_modeling.md"
+      ],
+      "retrieved_sources": [
+        "vector_databases.md",
+        "cost_modeling.md",
+        "embedding_models.md",
+        "rag_architecture.md",
+        "retrieval_evaluation.md"
+      ],
+      "no_context_triggered": false,
+      "correctly_abstained": false,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "context_precision": 0.2,
+      "answer": "Based on the retrieved context, here is a summary relevant to 'When does a managed vector DB's premium become worth paying, despite the extra cost?': Vector Databases A vector database stores high-dimensional embeddings and supports approximate nearest neighbor (ANN) search. Popular indexing algorithms include HNSW (Hierarchical Navigable Small World graphs), IVF (Inv... [chunk_0]",
+      "faithfulness": 5,
+      "relevance": 4,
+      "em": 0.0,
+      "f1": 0.0,
+      "retrieval_latency_ms": 2.050161361694336,
+      "generation_latency_ms": 0.0016689300537109375
+    },
+    {
+      "id": "q20",
+      "question": "What is the capital of France?",
+      "relevant_sources": [],
+      "retrieved_sources": [
+        "cost_modeling.md",
+        "vector_databases.md",
+        "retrieval_evaluation.md",
+        "embedding_models.md",
+        "llm_judge_basics.md"
+      ],
+      "no_context_triggered": true,
+      "correctly_abstained": true,
+      "recall_at_k": null,
+      "reciprocal_rank": null,
+      "ndcg_at_k": null,
+      "context_precision": null,
+      "answer": "I don't have relevant context in the corpus to answer this question. Try rephrasing, or this may be outside the ingested documents.",
+      "faithfulness": 1,
+      "relevance": 4,
+      "em": null,
+      "f1": null,
+      "retrieval_latency_ms": 2.0596981048583984,
+      "generation_latency_ms": 0.0
+    }
+  ]
+}

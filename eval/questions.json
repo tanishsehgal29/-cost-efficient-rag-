@@ -1,0 +1,22 @@
+[
+  {"id": "q1", "question": "Why does a large but lightly-queried vector index still cost a lot on managed services?", "relevant_sources": ["vector_databases.md"], "gold_answer": "because managed services bill on pod-hours / uptime, not query volume"},
+  {"id": "q2", "question": "Name two ANN indexing algorithms used by vector databases.", "relevant_sources": ["vector_databases.md"], "gold_answer": "HNSW and IVF"},
+  {"id": "q3", "question": "What dimensionality does all-MiniLM-L6-v2 produce?", "relevant_sources": ["embedding_models.md"], "gold_answer": "384"},
+  {"id": "q4", "question": "What dimensionality does OpenAI text-embedding-3-small produce?", "relevant_sources": ["embedding_models.md"], "gold_answer": "1536"},
+  {"id": "q5", "question": "Why might a hosted embedding model give better retrieval quality than a local open-source one?", "relevant_sources": ["embedding_models.md"], "gold_answer": "trained on larger and more diverse corpora"},
+  {"id": "q6", "question": "What are the main steps in a RAG pipeline, from ingestion to answer?", "relevant_sources": ["rag_architecture.md"], "gold_answer": "ingest, chunk, embed, store, retrieve top-k, generate grounded answer"},
+  {"id": "q7", "question": "What trade-off does small chunk size introduce in a RAG system?", "relevant_sources": ["rag_architecture.md"], "gold_answer": "improves precision but can lose surrounding context"},
+  {"id": "q8", "question": "What is a common overlap size recommendation relative to chunk size?", "relevant_sources": ["rag_architecture.md"], "gold_answer": "10-20 percent of chunk size"},
+  {"id": "q9", "question": "How should a RAG system avoid hallucinating when nothing relevant is retrieved?", "relevant_sources": ["rag_architecture.md"], "gold_answer": "refuse to answer using a similarity-score threshold before calling the LLM"},
+  {"id": "q10", "question": "What does Recall@k measure?", "relevant_sources": ["retrieval_evaluation.md"], "gold_answer": "whether at least one relevant document appears in the top-k results"},
+  {"id": "q11", "question": "How is Mean Reciprocal Rank calculated for a single query?", "relevant_sources": ["retrieval_evaluation.md"], "gold_answer": "1 divided by the rank position of the first relevant hit"},
+  {"id": "q12", "question": "What does nDCG generalize compared to simpler metrics like Recall@k?", "relevant_sources": ["retrieval_evaluation.md"], "gold_answer": "graded relevance, normalized against an ideal ranking"},
+  {"id": "q13", "question": "What is required to compute context precision?", "relevant_sources": ["retrieval_evaluation.md"], "gold_answer": "a labeled notion of relevance / human-annotated relevant chunks per question"},
+  {"id": "q14", "question": "What does faithfulness measure in LLM-as-judge evaluation?", "relevant_sources": ["llm_judge_basics.md"], "gold_answer": "whether every claim in the answer is supported by the retrieved context"},
+  {"id": "q15", "question": "How is answer relevance different from faithfulness?", "relevant_sources": ["llm_judge_basics.md"], "gold_answer": "relevance measures whether the answer addresses the question, independent of grounding"},
+  {"id": "q16", "question": "What is the difference between EM and F1 for answer evaluation?", "relevant_sources": ["llm_judge_basics.md"], "gold_answer": "EM requires an exact string match, F1 gives partial credit for token overlap"},
+  {"id": "q17", "question": "Roughly how much does a managed vector DB pod for ~1M vectors cost per month?", "relevant_sources": ["cost_modeling.md"], "gold_answer": "on the order of $70-100 per month"},
+  {"id": "q18", "question": "What operational responsibility does a team take on when self-hosting a vector store instead of using a managed service?", "relevant_sources": ["cost_modeling.md"], "gold_answer": "backups, scaling, and uptime themselves"},
+  {"id": "q19", "question": "When does a managed vector DB's premium become worth paying, despite the extra cost?", "relevant_sources": ["cost_modeling.md"], "gold_answer": "high QPS needs, multi-region replication, or lack of in-house ops capacity"},
+  {"id": "q20", "question": "What is the capital of France?", "relevant_sources": [], "gold_answer": null}
+]
